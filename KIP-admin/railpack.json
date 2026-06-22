@@ -1,0 +1,6 @@
+{
+  "root": "KIP-admin",
+  "deploy": {
+    "startCommand": "python bot.py"
+  }
+}

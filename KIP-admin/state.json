@@ -1,0 +1,24 @@
+{
+  "chats": {
+    "1336313898": {
+      "title": "fetro01",
+      "subscriptions": [
+        {
+          "course": 1,
+          "group": "КИП-101"
+        }
+      ],
+      "pinned_message_ids_by_subscription": {
+        "1:КИП-101": [
+          862
+        ]
+      },
+      "last_sent_sha256_by_subscription": {
+        "1:КИП-101": "9774e0dd43d8483081e36046faf130aa5135626d69cdb4051d008509218b37ad"
+      }
+    }
+  },
+  "last_schedules": {},
+  "pending_deletions": [],
+  "update_offset": 733145830
+}

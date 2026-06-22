@@ -1,0 +1,15 @@
+[Unit]
+Description=KIP-101 Telegram schedule bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory="/home/admin/Tg bot/KIP admin"
+EnvironmentFile="/home/admin/Tg bot/KIP admin/.env"
+ExecStart=/usr/bin/python3 "/home/admin/Tg bot/KIP admin/bot.py"
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
